@@ -1,1 +1,0 @@
-Kami akan terus memberikan informasi mengenai semua produk samsung galaxy keluaran lama ataupun terbaru yang nantinya semua hp samsung akan saya masukkan kedalam daftar dibawah ini jadi tunggu saja apabila ada update dari admin untuk menambahkan informasi terbaru.
