@@ -1,4 +1,4 @@
-Samsung Galaxy - Memang tidak henti-hentinya memproduksi ponsel android dengan merek unggulan yang paling populer di indonesia maka tidak heran apabila anda telah membeli hp samsung tipe j1 duos memory internal 4GB baik kondisi baru maupun bekas masih terbilang sangat bagus di pasaran indonesia.
+Samsung Galaxy - Memang tidak henti-hentinya memproduksi ponsel android dengan merek unggulan yang paling populer di indonesia maka tidak heran apabila anda telah membeli hp samsung tipe j1 duos memory internal 4GB baik kondisi baru maupun <a href="http://bekasterbaru.com">bekas terbaru</a> masih terbilang sangat bagus di pasaran indonesia.
 
 Jadi apabila anda hendak membeli second setidaknya harga jual mendekati harga baru paling tidak selisih antara Rp 200 sampai Rp 700 ribu saja harga second ini tidak pasti namun setelah kami melakukan review dari beberapa website besar jual beli barang bekas diperkirakan bisa kurang ataupun lebih.
 
